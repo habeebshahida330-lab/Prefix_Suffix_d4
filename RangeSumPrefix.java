@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 public class RangeSumPrefix {
     public static void main(String[] args){
         int[] arr={2,4,6,8,10};
@@ -29,3 +30,36 @@ public class RangeSumPrefix {
 //sum=sum+arr[i]
 //}
 //S.o.p(sum+"")
+=======
+public class RangeSumPrefix {
+    public static void main(String[] args){
+        int[] arr={2,4,6,8,10};
+        int[] prefixSum=new int[arr.length];
+        prefixSum[0]=arr[0];
+        
+        for(int i=1;i<arr.length;i++){
+            prefixSum[i]= prefixSum[i-1] + arr[i];
+
+        }
+        int L = 1;
+        int R = 3;
+
+        int sum;
+        if(L == 0) {
+            sum = prefixSum[R];
+        } else {
+            sum = prefixSum[R] - prefixSum[L-1];
+        }
+        System.out.println(sum+"");
+    }
+    
+}
+// BruteForce
+//int L=1
+// int R=3
+//int sum=0
+//for(int i=L;i<=R;i++){
+//sum=sum+arr[i]
+//}
+//S.o.p(sum+"")
+>>>>>>> 5a12b69ff41a4b96a46bde00c6771f843b17143a
